@@ -1,4 +1,4 @@
-# 
+# VIP Cat vs Dog Classifier with PyTorch and Streamlit 预设。集成 自然语言处理 和 数据可视化，性能最大化。
 
 
 
